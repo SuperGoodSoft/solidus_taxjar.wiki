@@ -2,11 +2,11 @@ This extension works by bypassing the default [behavior of taxes in Solidus](htt
 
 ## A Brief Overview of Tax Calculation in Solidus
 
-When an order is updated through the `Spree::OrderUpdater`, [taxes are updated with the configurable `tax_adjuster_class`](https://github.com/solidusio/solidus/blob/2762219f7e3fb8a2e1e50ca021945b8c30f796b5/core/app/models/spree/order_updater.rb#L219).
+When an order is updated through the `Spree::OrderUpdater`, taxes are updated with the configurable [`tax_adjuster_class`](https://github.com/solidusio/solidus/blob/2762219f7e3fb8a2e1e50ca021945b8c30f796b5/core/app/models/spree/order_updater.rb#L219).
 
-The default `tax_adjuster_class` will [use the configurable `tax_calculator_class` to calculate the taxes](https://github.com/solidusio/solidus/blob/2762219f7e3fb8a2e1e50ca021945b8c30f796b5/core/app/models/spree/tax/order_adjuster.rb#L17).
+The default `tax_adjuster_class` will use the configurable [`tax_calculator_class`](https://github.com/solidusio/solidus/blob/2762219f7e3fb8a2e1e50ca021945b8c30f796b5/core/app/models/spree/tax/order_adjuster.rb#L17) to calculate the taxes.
 
-The [default Tax Calculator](https://github.com/solidusio/solidus/blob/2762219f7e3fb8a2e1e50ca021945b8c30f796b5/core/app/models/spree/tax_calculator/default.rb) will use the configured `Spree::TaxRate`s to calculate taxes on a per item basis.
+The [Solidus default tax calculator](https://github.com/solidusio/solidus/blob/2762219f7e3fb8a2e1e50ca021945b8c30f796b5/core/app/models/spree/tax_calculator/default.rb) will use the configured `Spree::TaxRate`s to calculate taxes on a per item basis.
 
 ## How Solidus TaxJar modifies Tax Calculator 
 
