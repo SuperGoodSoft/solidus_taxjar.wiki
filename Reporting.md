@@ -10,15 +10,15 @@ TaxJar reports for.
 This article provides information about how to use and understand the reporting
 features as they're built into the Solidus TaxJar extension.
 
-Note that this article assumes you have already installed the Solidus TaxJar
-extension and connected it to your TaxJar account using an API key.
+_Note that this article assumes you have already installed the Solidus TaxJar
+extension and connected it to your TaxJar account using an API key._
 
 ## Important caveat about reporting old orders
 
 If TaxJar has no record of a historical order, from before the Solidus TaxJar
 extension was installed, **Solidus TaxJar cannot report changes to that order**.
 This means refunding or recalculating an unreported order will fail. To remedy
-this you can use the backfill order interface to first sync the historical
+this you can use [the backfill order interface](#Backfilling-reported-orders) to first sync the historical
 orders that you may want to re-report in the future.
 
 ## Turning on reporting syncing
@@ -32,8 +32,8 @@ From the Solidus admin:
    When the page reloads, you should see a message: "TaxJar settings updated!"
 
 Any orders that were completed and shipped before reporting syncing was turned
-on **will remain unsynced**. But you can use the order reporting backfill
-interface to sync them later.
+on **will remain unsynced**. But you can use [the order reporting backfill
+interface](#Backfilling-reported-orders) to sync them later.
 
 ## Sync states
 
