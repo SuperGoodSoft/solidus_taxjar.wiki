@@ -15,10 +15,11 @@ to your TaxJar account using an API key._
 ## Important caveat about reporting old orders
 
 If TaxJar has no record of a historical order, from before the Solidus TaxJar
-extension was installed, **Solidus TaxJar cannot report changes to that order**.
-This means refunding or recalculating an unreported order will fail. To remedy
-this you can use [the backfill order interface](#Backfilling-reported-orders) to first sync the historical
-orders that you may want to re-report in the future.
+extension was installed, **Solidus TaxJar cannot sync changes to that order to
+TaxJar**. This means syncing an unreported order that is being refunded or
+recalculated will fail. To remedy this you can use [the backfill order
+interface](#Backfilling-reported-orders) to first sync the historical orders
+that you may want to re-report in the future.
 
 ## Turning on reporting syncing
 
