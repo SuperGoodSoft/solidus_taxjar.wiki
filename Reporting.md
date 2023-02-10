@@ -8,10 +8,9 @@ installed this extension halfway through a tax period you intend to generate
 TaxJar reports for.
 
 This article provides information about how to use and understand the reporting
-features as they're built into the Solidus TaxJar extension.
-
-_Note that this article assumes you have already installed the Solidus TaxJar
-extension and connected it to your TaxJar account using an API key._
+features as they're built into the Solidus TaxJar extension. _Note that this article
+assumes you have already installed the Solidus TaxJar extension and connected it
+to your TaxJar account using an API key._
 
 ## Important caveat about reporting old orders
 
