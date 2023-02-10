@@ -2,7 +2,7 @@ The Solidus TaxJar extension integrates with TaxJar's [reporting
 feature](https://www.taxjar.com/product/reports). It does this by syncing the
 information required by TaxJar when the order is shipped.
 
-Solidus TaxJar also provides a an order reporting backfill feature. This lets
+Solidus TaxJar also provides an order reporting backfill feature. This lets
 you easily sync any historical orders to TaxJar. You may want to use this if you
 installed this extension halfway through a tax period you intend to generate
 TaxJar reports for.
