@@ -31,6 +31,8 @@ From the Solidus admin:
 4. Press the **Update Configuration** button.
    When the page reloads, you should see a message: "TaxJar settings updated!"
 
+<img width="1200" alt="Highlighting the 'transaction sync' configuration checkbox in the Solidus admin" src="https://user-images.githubusercontent.com/883581/218197426-36098147-6ff8-4037-8d98-4dc15e954049.png">
+
 Any orders that were completed and shipped before reporting syncing was turned
 on **will remain unsynced**. But you can use [the order reporting backfill
 interface](#Backfilling-reported-orders) to sync them later.
@@ -62,13 +64,21 @@ To view an order's sync state:
 2. Check the right-hand order summary pane for the **Reported to TaxJar at**
    timestamp and the **TaxJar Sync** status indicator.
 
+<img width="1200" alt="Highlights the TaxJar information in the order summary pane" src="https://user-images.githubusercontent.com/883581/218197596-48c96706-530b-4ee5-b2af-d824fcce5ce0.png">
+
 If you need more information about the history of the sync state, navigate to
 the **TaxJar Sync History** tab for the order.
+
+<img width="900" alt="Highlights the TaxJar Sync History tab in the Solidus admin order tabs" src="https://user-images.githubusercontent.com/883581/218197763-bbd1588d-b986-48d8-8edc-d69b3a533316.png">
+
+<img width="1200" alt="Highlights the TaxJar Sync History tab contents" src="https://user-images.githubusercontent.com/883581/218197668-915df2f2-7469-4d0c-a324-f6fcd1aba3e6.png">
 
 ## Backfilling reported orders
 
 If you want to sync historical Solidus orders to TaxJar for reporting purposes,
 you can use the order backfill interface.
+
+<img width="1200" alt="Shows the backfill admin interface" src="https://user-images.githubusercontent.com/883581/218197882-83903280-0c50-46e5-84e0-2e27b85fa147.png">
 
 From the Solidus admin:
 
